@@ -4,7 +4,7 @@
 
 ![The command post in action, shown with made-up data](docs/demo.gif)
 
-[Watch in higher quality](docs/demo.mp4) · [Full-size screenshot](docs/screenshot.png) · all data shown is invented
+[Watch in higher quality](docs/demo.mp4) · [Full-size screenshot](docs/screenshot.png) · [Poster screen](docs/poster.png) · all data shown is invented
 
 Ads want your eyes. Trackers want your life story. This wants neither, and it keeps score.
 
@@ -18,6 +18,8 @@ Ads want your eyes. Trackers want your life story. This wants neither, and it ke
 - **A five-year plan**, and a poster when you fulfil it.
 - **Comrade Marx**, who comments on your traffic.
 - Russian and English on screen. No browser, no desktop: straight to the framebuffer.
+
+![Workers of the world, block ads! Five-year plan poster screen](docs/poster.png)
 
 Under the hood: Pi-hole for blocking, Unbound so your lookups go to the source instead of a big resolver, and HaGeZi's lists doing the heavy lifting.
 
