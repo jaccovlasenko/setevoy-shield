@@ -30,7 +30,7 @@ Under the hood: Pi-hole for blocking, Unbound so your lookups go to the source i
 ## Install
 
 ```bash
-git clone <this repo> setevoy-shield
+git clone https://github.com/jaccovlasenko/setevoy-shield.git setevoy-shield
 cd setevoy-shield
 sudo ./install.sh
 ```
