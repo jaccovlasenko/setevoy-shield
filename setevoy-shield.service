@@ -1,0 +1,25 @@
+[Unit]
+Description=SETEVOY SHCHIT (СЕТЕВОЙ ЩИТ) Pi-hole dashboard on tty1
+After=pihole-FTL.service unbound.service
+Conflicts=getty@tty1.service
+After=getty@tty1.service
+
+[Service]
+Nice=10
+Type=simple
+ExecStartPre=-/usr/bin/dmesg -n 1
+ExecStartPre=-/usr/bin/setterm --term linux --blank 0 --powerdown 0 --cursor off
+ExecStart=/usr/bin/python3 -B /opt/setevoy-shield/shield.py
+StandardInput=tty
+StandardOutput=tty
+StandardError=journal
+TTYPath=/dev/tty1
+TTYReset=yes
+TTYVHangup=yes
+TTYVTDisallocate=yes
+Environment=TERM=linux
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
